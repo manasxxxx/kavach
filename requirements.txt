@@ -1,0 +1,9 @@
+transformers
+torch
+torchaudio
+librosa
+numpy
+scipy
+soundfile
+pandas
+tqdm
